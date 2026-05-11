@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: rian-tech-solutions
+    env: node
+    buildCommand: npm ci && npm run build
+    outputDir: dist/
+    # For Vite static SPA; Render serves index.html automatically
+
